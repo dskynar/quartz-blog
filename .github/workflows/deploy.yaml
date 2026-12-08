@@ -39,7 +39,7 @@ jobs:
         run: npm ci
 
       - name: Build Quartz Site
-        run: npx quartz build -d content/30-Publish
+        run: npx quartz build -d 01_General/6_Publish
 
       - name: Upload Artifacts
         uses: actions/upload-pages-artifact@v3
